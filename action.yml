@@ -36,7 +36,7 @@ runs:
     # Keep this list and the p6-gh-release bump rules in sync. The release
     # logic is the anchored side; change this list first.
     - name: Lint PR Title
-      uses: amannn/action-semantic-pull-request@v6.1.1
+      uses: amannn/action-semantic-pull-request@v6.1.4
       env:
         GITHUB_TOKEN: ${{ inputs.gh_token }}
       with:
