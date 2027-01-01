@@ -1,6 +1,6 @@
-# p6m7g8-actions/p6-gh-pr-title-linter
+# p6m7g8-actions/p6-gh-pr-title-lint
 
-- [p6m7g8-actions/p6-gh-pr-title-linter](#p6m7g8-actionsp6-gh-pr-title-linter)
+- [p6m7g8-actions/p6-gh-pr-title-lint](#p6m7g8-actionsp6-gh-pr-title-lint)
   - [Usage](#usage)
   - [Accepted types](#accepted-types)
   - [Types that ship no release](#types-that-ship-no-release)
@@ -17,7 +17,7 @@
 
 ## Accepted types
 
-Every accepted type is listed with what `p6m7g8-actions/p6-gh-release` does
+Every accepted type is listed with what `p6m7g8-actions/p6-gh-release-cut` does
 with it once the title lands on `main`.
 
 | Type | Release |
@@ -62,5 +62,5 @@ Nothing in the queue path lints a title, so `merge queue` was never
 load-bearing: both `build.yml` and `pull-request-lint.yml` skip the lint on
 `merge_group` and on `gh-readonly-queue` pushes.
 
-Keep this list and the `p6-gh-release` bump rules in sync. The release logic is
+Keep this list and the `p6-gh-release-cut` bump rules in sync. The release logic is
 the anchored side, so change this action first.
